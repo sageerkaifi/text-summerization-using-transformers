@@ -1,9 +1,3 @@
-<img src="https://r2cdn.perplexity.ai/pplx-full-logo-primary-dark%402x.png" style="height:64px;margin-right:32px"/>
-
-# write readme markdown file for this
-
-Got it ✅ — You basically want a **README.md** text for the **Text Summarizer using Transformers** project from your attached notebook.
-Here’s a clean, beginner‑friendly, and GitHub‑ready README you can copy‑paste:
 
 ***
 
@@ -128,4 +122,5 @@ This project is licensed under the MIT License.
 You’re free to use, modify, and distribute it.
 
 ***
+
 
